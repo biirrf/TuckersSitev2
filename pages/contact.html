@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Tuckers Solicitors | 24hr Criminal Defence Advice | 03309 120 010</title>
+<meta name="description" content="Contact Tuckers Solicitors for expert criminal defence advice. Available 24 hours, 365 days a year. Call 03309 120 010 or use our enquiry form. Legal Aid and private.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Barlow+Condensed:wght@700;800;900&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/shared.css">
+<style>
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start}
+.contact-form-wrap{background:#fff;padding:3rem;box-shadow:0 4px 32px rgba(92,45,126,.08)}
+.form-title{font-family:var(--disp);font-size:2rem;font-weight:900;text-transform:uppercase;color:var(--dark-text);margin-bottom:.5rem}
+.form-sub{font-size:.88rem;color:var(--mid-text);line-height:1.65;margin-bottom:2rem}
+.form-group{margin-bottom:1.4rem}
+.form-group label{display:block;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mid-text);margin-bottom:.5rem;font-weight:500}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:.85rem 1rem;border:1.5px solid rgba(92,45,126,.18);font-family:var(--body);font-size:.9rem;color:var(--dark-text);background:#fff;outline:none;transition:border-color .25s;resize:vertical}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--p)}
+.form-group textarea{min-height:120px}
+.form-group select{cursor:pointer}
+.form-2col{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.form-submit{background:var(--p);color:#fff;font-family:var(--body);font-size:.78rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;padding:1rem 2.5rem;border:none;cursor:pointer;width:100%;transition:all .25s;margin-top:.5rem}
+.form-submit:hover{background:var(--pd)}
+.form-notice{font-size:.72rem;color:var(--mid-text);line-height:1.6;margin-top:1rem;opacity:.7}
+.contact-info{display:flex;flex-direction:column;gap:2rem}
+.contact-info-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);padding:2rem}
+.ci-title{font-family:var(--disp);font-size:1rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--w);margin-bottom:1rem}
+.ci-row{display:flex;gap:.8rem;align-items:flex-start;margin-bottom:.8rem;font-size:.88rem;color:var(--f1);line-height:1.55}
+.ci-row svg{width:16px;height:16px;flex-shrink:0;margin-top:.15rem;opacity:.6}
+.ci-big{font-family:var(--disp);font-size:1.8rem;font-weight:900;color:var(--w);margin-bottom:.4rem}
+.social-row{display:flex;gap:.8rem;margin-top:1.2rem;flex-wrap:wrap}
+.social-btn{display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);color:var(--f1);font-family:var(--body);font-size:.72rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;padding:.6rem 1.1rem;text-decoration:none;transition:all .25s}
+.social-btn:hover{background:rgba(255,255,255,.16);color:var(--w)}
+.form-success{display:none;background:rgba(59,184,70,.12);border:1px solid rgba(59,184,70,.3);padding:1.5rem;text-align:center;color:var(--dark-text)}
+.form-success.show{display:block}
+@media(max-width:900px){.contact-grid{grid-template-columns:1fr;gap:2.5rem}.form-2col{grid-template-columns:1fr}}
+</style>
+</head>
+<body><div class="toast" id="toast"></div>
+<div class="mob-menu" id="mobMenu">
+  <button class="mob-close" id="mobClose">&#10005;</button>
+  <a href="../index.html" onclick="closeMob()">Home</a>
+  <a href="practice-areas.html" onclick="closeMob()">Practice Areas</a>
+  <a href="our-team.html" onclick="closeMob()">Our Team</a>
+  <a href="offices.html" onclick="closeMob()">Offices</a>
+  <a href="understand-the-law.html" onclick="closeMob()">Understand the Law</a>
+  <a href="news.html" onclick="closeMob()">News</a>
+  <a href="contact.html" onclick="closeMob()">Contact</a>
+  <a href="tel:03309120010" class="mob-tel">03309 120 010</a>
+</div>
+<nav id="nav" class="solid">
+  <a href="../index.html" class="nav-logo" id="logoLink">Tuckers Solicitors</a>
+  <ul class="nav-links">
+    <li><a href="practice-areas.html">Practice Areas</a></li>
+    <li><a href="our-team.html">Our Team</a></li>
+    <li><a href="offices.html">Offices</a></li>
+    <li><a href="understand-the-law.html">Understand the Law</a></li>
+    <li><a href="news.html">News</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="nav-cta">Get Advice</a>
+  <button class="nav-ham" id="navHam">&#9776;</button>
+</nav><div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span class="ticker-item">Chambers and Partners Band 1</span><span class="ticker-item">Legal 500 Tier 1</span><span class="ticker-item">Available 24 / 7</span><span class="ticker-item">Est. 1980</span><span class="ticker-item">Legal Aid and Private</span><span class="ticker-item">20+ Offices UK-Wide</span><span class="ticker-item">Chambers and Partners Band 1</span><span class="ticker-item">Legal 500 Tier 1</span><span class="ticker-item">Available 24 / 7</span><span class="ticker-item">Est. 1980</span><span class="ticker-item">Legal Aid and Private</span><span class="ticker-item">20+ Offices UK-Wide</span>
+  </div>
+</div>
+<section class="page-hero">
+  <div class="breadcrumb"><a href="../index.html">Home</a><span>/</span>Contact</div>
+  <div class="eyebrow">Get in Touch</div>
+  <h1>Contact Us</h1>
+  <p>We are available 24 hours a day, 365 days a year. Call our emergency line at any time or use the form below and we will respond as soon as possible.</p>
+</section>
+
+<section style="background:var(--pdd)">
+  <div class="contact-grid">
+    <div>
+      <div class="contact-form-wrap reveal">
+        <div class="form-title">Send an Enquiry</div>
+        <p class="form-sub">Fill in the form below and a member of our team will be in touch. For urgent matters please call our 24-hour line directly on 03309 120 010.</p>
+        <div class="form-success" id="formSuccess">
+          <div style="font-family:var(--disp);font-size:1.4rem;font-weight:900;text-transform:uppercase;color:var(--p);margin-bottom:.5rem">Thank You</div>
+          <p style="font-size:.9rem;color:var(--mid-text)">Your enquiry has been received. A member of our team will be in touch shortly. For urgent matters please call 03309 120 010.</p>
+        </div>
+        <form id="contactForm" onsubmit="submitForm(event)">
+          <div class="form-2col">
+            <div class="form-group"><label>First Name *</label><input type="text" required placeholder="Your first name"></div>
+            <div class="form-group"><label>Last Name *</label><input type="text" required placeholder="Your last name"></div>
+          </div>
+          <div class="form-group"><label>Email Address *</label><input type="email" required placeholder="your@email.com"></div>
+          <div class="form-group"><label>Phone Number *</label><input type="tel" required placeholder="07700 000000"></div>
+          <div class="form-group">
+            <label>Office Nearest to You</label>
+            <select>
+              <option value="">Please choose an office</option>
+              <option>London - Warren Street (Head Office)</option>
+              <option>Manchester - Mosley Street</option>
+              <option>Manchester - Bury</option>
+              <option>Birmingham - Central</option>
+              <option>Coventry</option>
+              <option>Leeds</option>
+              <option>Liverpool</option>
+              <option>Leicester</option>
+              <option>Nottingham</option>
+              <option>Stoke-on-Trent</option>
+              <option>Kent - Margate</option>
+              <option>Kent - Medway</option>
+              <option>Sussex - Brighton</option>
+              <option>Sussex - Hastings</option>
+              <option>London - Enfield</option>
+              <option>London - Hounslow</option>
+              <option>London - Stratford</option>
+              <option>London - Camberwell</option>
+              <option>Crawley</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Type of Enquiry</label>
+            <select>
+              <option value="">Please choose</option>
+              <option>General criminal defence enquiry</option>
+              <option>Police station - I need a duty solicitor now</option>
+              <option>Fraud and financial crime</option>
+              <option>Road traffic offence</option>
+              <option>Civil liberties or claim against police</option>
+              <option>Extradition</option>
+              <option>Prison law</option>
+              <option>Courts martial or military law</option>
+              <option>Terrorism or national security</option>
+              <option>Confiscation or asset recovery</option>
+              <option>I am not sure - I need advice</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Your Message *</label><textarea required placeholder="Please tell us briefly about your situation. Do not include sensitive information in this form."></textarea></div>
+          <button type="submit" class="form-submit">Send Enquiry</button>
+          <p class="form-notice">By submitting this form you agree to us contacting you in relation to your enquiry. Your information will be treated confidentially and in accordance with our Privacy Notice. For urgent matters please always call 03309 120 010 rather than using this form.</p>
+        </form>
+      </div>
+    </div>
+    <div class="contact-info reveal">
+      <div class="contact-info-card">
+        <div class="ci-title">24-Hour Emergency Line</div>
+        <div class="ci-big">03309 120 010</div>
+        <p style="font-size:.84rem;color:var(--f2);line-height:1.65;margin-bottom:1rem">This number connects you directly to a qualified criminal defence lawyer at any time of day or night, including weekends and bank holidays. Do not wait if you need urgent advice.</p>
+        <a href="tel:03309120010" class="btn-w" style="font-size:.72rem;padding:.75rem 1.5rem">Call Now</a>
+      </div>
+      <div class="contact-info-card">
+        <div class="ci-title">Email Contacts</div>
+        <div class="ci-row"><svg viewBox="0 0 16 16" fill="none"><rect x="2" y="4" width="12" height="9" rx="1" stroke="white" stroke-width="1.2"/><path d="M2 5l6 4 6-4" stroke="white" stroke-width="1.2" stroke-linecap="round"/></svg><span><strong style="color:var(--w);font-weight:500">General Queries:</strong><br>helpdesk@tuckerssolicitors.com</span></div>
+        <div class="ci-row"><svg viewBox="0 0 16 16" fill="none"><rect x="2" y="4" width="12" height="9" rx="1" stroke="white" stroke-width="1.2"/><path d="M2 5l6 4 6-4" stroke="white" stroke-width="1.2" stroke-linecap="round"/></svg><span><strong style="color:var(--w);font-weight:500">Private Client (24/7):</strong><br>PCCD@tuckerssolicitors.com</span></div>
+      </div>
+      <div class="contact-info-card">
+        <div class="ci-title">Find Us on Social Media</div>
+        <p style="font-size:.84rem;color:var(--f2);margin-bottom:.5rem">Follow us for legal updates, case news, and advice.</p>
+        <div class="social-row">
+          <a href="https://www.linkedin.com/company/tuckers-solicitors" target="_blank" rel="noopener" class="social-btn">LinkedIn</a>
+          <a href="https://twitter.com/tuckerslaw" target="_blank" rel="noopener" class="social-btn">X / Twitter</a>
+          <a href="https://www.facebook.com/criminalsolicitors" target="_blank" rel="noopener" class="social-btn">Facebook</a>
+          <a href="https://www.youtube.com/@tuckerssolicitors" target="_blank" rel="noopener" class="social-btn">YouTube</a>
+        </div>
+      </div>
+      <div class="contact-info-card">
+        <div class="ci-title">Head Office</div>
+        <div class="ci-row"><svg viewBox="0 0 16 16" fill="none"><path d="M8 1.5C5.5 1.5 3.5 3.5 3.5 6c0 3.5 4.5 8.5 4.5 8.5s4.5-5 4.5-8.5c0-2.5-2-4.5-4.5-4.5z" stroke="white" stroke-width="1.2"/><circle cx="8" cy="6" r="1.5" stroke="white" stroke-width="1.2"/></svg><span>39 Warren Street, London, W1T 6AF<br><a href="pages/offices.html" style="color:var(--plx);text-decoration:none;font-size:.8rem">Find all 20+ offices</a></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="f-emergency">
+    <div class="f-emergency-text"><strong>24-Hour Emergency Line</strong><span>Available every day including weekends and bank holidays</span></div>
+    <a href="tel:03309120010" class="f-emergency-num">03309 120 010</a>
+  </div>
+  <div class="f-top">
+    <div>
+      <div class="f-logo">Tuckers Solicitors</div>
+      <div class="f-tagbox">Standing Up For You</div>
+      <p class="f-desc">The UK's leading criminal defence law firm. Established 1980. Available 24 hours a day, 365 days a year across 20+ offices.</p>
+      <p class="f-sra">Tuckers Solicitors LLP is authorised and regulated by the Solicitors Regulation Authority (No. 592449) and registered in England and Wales (No. OC382272).</p>
+      <div class="f-social">
+        <a href="https://twitter.com/tuckerslaw" class="f-soc" target="_blank" rel="noopener">X</a>
+        <a href="https://www.facebook.com/criminalsolicitors" class="f-soc" target="_blank" rel="noopener">f</a>
+        <a href="https://www.linkedin.com/company/tuckers-solicitors" class="f-soc" target="_blank" rel="noopener">in</a>
+      </div>
+    </div>
+    <div class="f-col"><h4>Practice Areas</h4><ul class="f-links">
+      <li><a href="practice-areas.html#criminal-defence">Criminal Defence</a></li>
+      <li><a href="practice-areas.html#fraud">Fraud and Business Crime</a></li>
+      <li><a href="practice-areas.html#road-traffic">Road Traffic</a></li>
+      <li><a href="practice-areas.html#civil-liberties">Civil Liberties</a></li>
+      <li><a href="practice-areas.html#extradition">Extradition</a></li>
+      <li><a href="practice-areas.html#prison-law">Prison Law</a></li>
+      <li><a href="practice-areas.html">All Areas</a></li>
+    </ul></div>
+    <div class="f-col"><h4>Our Offices</h4><ul class="f-links">
+      <li><a href="offices.html#london">London (HQ)</a></li>
+      <li><a href="offices.html#manchester">Manchester</a></li>
+      <li><a href="offices.html#birmingham">Birmingham</a></li>
+      <li><a href="offices.html#leeds">Leeds</a></li>
+      <li><a href="offices.html#liverpool">Liverpool</a></li>
+      <li><a href="offices.html">All 20+ Offices</a></li>
+    </ul></div>
+    <div class="f-col"><h4>Legal Guide</h4><ul class="f-links">
+      <li><a href="understand-the-law.html#arrested">If You Are Arrested</a></li>
+      <li><a href="understand-the-law.html#police-station">At the Police Station</a></li>
+      <li><a href="understand-the-law.html#magistrates">Magistrates Court</a></li>
+      <li><a href="understand-the-law.html#crown-court">Crown Court</a></li>
+      <li><a href="understand-the-law.html#legal-aid">Legal Aid Guide</a></li>
+      <li><a href="understand-the-law.html#bail">Bail Explained</a></li>
+    </ul></div>
+    <div class="f-col"><h4>Information</h4><ul class="f-links">
+      <li><a href="our-team.html">Our Lawyers</a></li>
+      <li><a href="news.html">News and Updates</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li><a href="#">Accreditations</a></li>
+      <li><a href="#">Careers</a></li>
+    </ul></div>
+  </div>
+  <div class="f-bottom">
+    <p class="f-copy">2026 Tuckers Solicitors LLP &middot; All rights reserved</p>
+    <div class="f-legal"><a href="#">Privacy Notice</a><a href="#">Terms of Use</a><a href="#">Complaints</a><a href="#">Equality and Diversity</a></div>
+  </div>
+</footer>
+<script src="../assets/shared.js"></script>
+<script>
+function submitForm(e){
+  e.preventDefault();
+  document.getElementById("contactForm").style.display="none";
+  document.getElementById("formSuccess").classList.add("show");
+}
+</script>
+</body></html>

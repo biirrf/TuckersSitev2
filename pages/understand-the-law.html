@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Understand the Law | Tuckers Solicitors | Complete Criminal Justice Guide</title>
+<meta name="description" content="A plain English guide to the criminal justice process in England and Wales. What happens when you are arrested, at the police station, Magistrates Court, Crown Court and beyond.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Barlow+Condensed:wght@700;800;900&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/shared.css">
+<style>
+.guide-grid{display:grid;grid-template-columns:260px 1fr;gap:4rem;align-items:start}
+.guide-nav{position:sticky;top:5.5rem}
+.guide-nav-title{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--mid-text);margin-bottom:1rem;font-weight:500}
+.guide-nav-links{list-style:none;border-left:2px solid rgba(92,45,126,.15)}
+.guide-nav-links li a{display:block;padding:.6rem 1rem;font-size:.82rem;color:var(--mid-text);text-decoration:none;transition:all .25s;border-left:2px solid transparent;margin-left:-2px}
+.guide-nav-links li a:hover,.guide-nav-links li a.active{color:var(--p);border-left-color:var(--p);background:rgba(92,45,126,.04)}
+.guide-section{margin-bottom:5rem;scroll-margin-top:6rem}
+.guide-section-header{background:var(--p);padding:2rem 2.5rem;margin-bottom:2.5rem;display:flex;align-items:center;gap:1.5rem}
+.guide-section-num{font-family:var(--disp);font-size:3rem;font-weight:900;color:rgba(255,255,255,.2);line-height:1;flex-shrink:0}
+.guide-section-title{font-family:var(--disp);font-size:1.8rem;font-weight:900;text-transform:uppercase;letter-spacing:.03em;color:#fff}
+.guide-body{font-size:.95rem;line-height:1.9;color:var(--mid-text)}
+.guide-body p+p{margin-top:1.1rem}
+.guide-body h3{font-family:var(--disp);font-size:1.2rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--dark-text);margin:2rem 0 .8rem}
+.guide-tip{background:rgba(92,45,126,.06);border-left:3px solid var(--p);padding:1.2rem 1.5rem;margin:1.5rem 0}
+.guide-tip-title{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--p);margin-bottom:.5rem;font-weight:600}
+.guide-tip p{font-size:.88rem;color:var(--mid-text);line-height:1.7}
+.guide-steps{counter-reset:steps;margin:1.5rem 0}
+.guide-step{display:flex;gap:1.2rem;margin-bottom:1.2rem;counter-increment:steps}
+.guide-step::before{content:counter(steps);font-family:var(--disp);font-size:1.1rem;font-weight:900;color:#fff;background:var(--p);width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:.1rem}
+.guide-step-body{font-size:.9rem;line-height:1.75;color:var(--mid-text)}
+.guide-step-body strong{color:var(--dark-text)}
+.guide-cta-band{background:var(--p);padding:2rem 2.5rem;margin-top:3rem;display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap}
+.guide-cta-text{font-family:var(--disp);font-size:1.2rem;font-weight:800;text-transform:uppercase;color:#fff}
+.guide-cta-sub{font-size:.82rem;color:rgba(255,255,255,.65);margin-top:.3rem}
+@media(max-width:900px){.guide-grid{grid-template-columns:1fr;gap:2rem}.guide-nav{position:static;border:1px solid rgba(92,45,126,.15);padding:1.2rem;background:var(--grey);margin-bottom:2rem}}
+</style>
+</head>
+<body><div class="toast" id="toast"></div>
+<div class="mob-menu" id="mobMenu">
+  <button class="mob-close" id="mobClose">&#10005;</button>
+  <a href="../index.html" onclick="closeMob()">Home</a>
+  <a href="practice-areas.html" onclick="closeMob()">Practice Areas</a>
+  <a href="our-team.html" onclick="closeMob()">Our Team</a>
+  <a href="offices.html" onclick="closeMob()">Offices</a>
+  <a href="understand-the-law.html" onclick="closeMob()">Understand the Law</a>
+  <a href="news.html" onclick="closeMob()">News</a>
+  <a href="contact.html" onclick="closeMob()">Contact</a>
+  <a href="tel:03309120010" class="mob-tel">03309 120 010</a>
+</div>
+<nav id="nav" class="solid">
+  <a href="../index.html" class="nav-logo" id="logoLink">Tuckers Solicitors</a>
+  <ul class="nav-links">
+    <li><a href="practice-areas.html">Practice Areas</a></li>
+    <li><a href="our-team.html">Our Team</a></li>
+    <li><a href="offices.html">Offices</a></li>
+    <li><a href="understand-the-law.html">Understand the Law</a></li>
+    <li><a href="news.html">News</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="nav-cta">Get Advice</a>
+  <button class="nav-ham" id="navHam">&#9776;</button>
+</nav><div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span class="ticker-item">Chambers and Partners Band 1</span><span class="ticker-item">Legal 500 Tier 1</span><span class="ticker-item">Available 24 / 7</span><span class="ticker-item">Est. 1980</span><span class="ticker-item">Legal Aid and Private</span><span class="ticker-item">20+ Offices UK-Wide</span><span class="ticker-item">Chambers and Partners Band 1</span><span class="ticker-item">Legal 500 Tier 1</span><span class="ticker-item">Available 24 / 7</span><span class="ticker-item">Est. 1980</span><span class="ticker-item">Legal Aid and Private</span><span class="ticker-item">20+ Offices UK-Wide</span>
+  </div>
+</div>
+<section class="page-hero">
+  <div class="breadcrumb"><a href="../index.html">Home</a><span>/</span>Understand the Law</div>
+  <div class="eyebrow">Plain English Legal Guide</div>
+  <h1>Understand<br>the Law</h1>
+  <p>A clear, jargon-free guide to what happens at every stage of the criminal justice process in England and Wales. Whether you have just been arrested, charged, or are supporting someone facing proceedings, this guide explains what to expect.</p>
+</section>
+
+<section style="background:var(--grey);color:var(--dark-text)">
+  <div class="guide-grid">
+    <div class="guide-nav reveal">
+      <div class="guide-nav-title">Contents</div>
+      <ul class="guide-nav-links">
+        <li><a href="#arrested">1. If You Are Arrested</a></li>
+        <li><a href="#police-station">2. At the Police Station</a></li>
+        <li><a href="#bail">3. Bail Explained</a></li>
+        <li><a href="#charges">4. Being Charged</a></li>
+        <li><a href="#magistrates">5. Magistrates Court</a></li>
+        <li><a href="#crown-court">6. Crown Court</a></li>
+        <li><a href="#sentencing">7. Sentencing</a></li>
+        <li><a href="#appeals">8. Appeals</a></li>
+        <li><a href="#legal-aid">9. Legal Aid Explained</a></li>
+        <li><a href="#rights">10. Your Rights</a></li>
+      </ul>
+    </div>
+    <div>
+
+      <div class="guide-section reveal" id="arrested">
+        <div class="guide-section-header"><div class="guide-section-num">01</div><div class="guide-section-title">If You Are Arrested</div></div>
+        <div class="guide-body">
+          <p>Being arrested does not mean you are guilty of anything. It means a police officer has reasonable grounds to suspect you of an offence. Understanding what happens next can make a significant difference to the outcome of your case.</p>
+          <h3>What happens at the moment of arrest</h3>
+          <p>The officer must tell you that you are under arrest, what offence is suspected, and why the arrest is necessary. They must also caution you with the words: "You do not have to say anything. But it may harm your defence if you do not mention when questioned something which you later rely on in court. Anything you do say may be given in evidence."</p>
+          <div class="guide-tip"><div class="guide-tip-title">Critical Advice</div><p>Do not answer questions or make any comment after arrest. Politely say "I would like to speak to my solicitor before answering any questions." This is your absolute right and exercising it cannot be used against you.</p></div>
+          <h3>Voluntary attendance</h3>
+          <p>You may be asked to attend a police station voluntarily for an interview without being formally arrested. You have the same rights in a voluntary interview as an arrested person, including the right to free legal advice. Never attend a voluntary police interview without speaking to a solicitor first.</p>
+        </div>
+        <div class="guide-cta-band">
+          <div><div class="guide-cta-text">Arrested right now?</div><div class="guide-cta-sub">We attend police stations 24 hours a day, 365 days a year</div></div>
+          <a href="tel:03309120010" class="btn-w" style="font-size:.72rem;padding:.75rem 1.5rem">Call 03309 120 010</a>
+        </div>
+      </div>
+
+      <div class="guide-section reveal" id="police-station">
+        <div class="guide-section-header"><div class="guide-section-num">02</div><div class="guide-section-title">At the Police Station</div></div>
+        <div class="guide-body">
+          <p>When you arrive at the police station you will be dealt with by a custody sergeant, who is independent of the investigating officers. They will explain your rights and decide whether to authorise your detention.</p>
+          <h3>Your rights in custody</h3>
+          <div class="guide-steps">
+            <div class="guide-step"><div class="guide-step-body"><strong>Right to a solicitor:</strong> You have the absolute right to free, independent legal advice at any time while detained. The police cannot question you until you have had this advice unless you explicitly waive the right. Never waive this right.</div></div>
+            <div class="guide-step"><div class="guide-step-body"><strong>Right to have someone informed:</strong> The police must, if you wish, inform someone you know of your arrest and detention. There are some limited exceptions in serious cases.</div></div>
+            <div class="guide-step"><div class="guide-step-body"><strong>Right to see the custody record:</strong> You or your solicitor can inspect the custody record, which logs everything that happens to you in custody.</div></div>
+            <div class="guide-step"><div class="guide-step-body"><strong>Right to medical treatment:</strong> If you feel unwell or require medication you should tell the custody sergeant immediately.</div></div>
+          </div>
+          <h3>The police interview</h3>
+          <p>Police interviews under caution are tape-recorded and can be used as evidence. Your solicitor will advise you whether to answer questions, give a prepared statement, or exercise your right to silence. Each case is different and this decision should always be made with legal advice.</p>
+          <div class="guide-tip"><div class="guide-tip-title">How long can police hold you?</div><p>Normally up to 24 hours without charge. This can be extended to 36 hours by a senior officer, and up to 96 hours by a magistrate. For terrorism offences, detention can be up to 14 days. Your solicitor can make representations to the custody sergeant about your detention.</p></div>
+        </div>
+      </div>
+
+      <div class="guide-section reveal" id="bail">
+        <div class="guide-section-header"><div class="guide-section-num">03</div><div class="guide-section-title">Bail Explained</div></div>
+        <div class="guide-body">
+          <p>Bail is the release of a suspect from custody, either to await further police investigation or to attend court. It can be granted with or without conditions.</p>
+          <h3>Police bail</h3>
+          <p>After questioning, the police may release you on bail (sometimes called pre-charge bail) while they continue their investigation. Conditions can be attached, such as not contacting certain people or surrendering your passport. You will be given a date to return to the police station.</p>
+          <h3>Court bail</h3>
+          <p>Once charged, the court decides whether to grant bail. Factors include the seriousness of the offence, your personal circumstances, likelihood of attending court, and risk of further offending or interfering with witnesses.</p>
+          <div class="guide-tip"><div class="guide-tip-title">Bail conditions</div><p>Common bail conditions include a curfew, residence at a specific address, reporting to a police station, non-contact with witnesses, and electronic tagging. Your solicitor can argue against conditions they believe are disproportionate and can apply to vary conditions if circumstances change.</p></div>
+        </div>
+      </div>
+
+      <div class="guide-section reveal" id="charges">
+        <div class="guide-section-header"><div class="guide-section-num">04</div><div class="guide-section-title">Being Charged</div></div>
+        <div class="guide-body">
+          <p>Being charged means the police or Crown Prosecution Service (CPS) have decided there is enough evidence to prosecute you for a specific offence. You will be given a charge sheet setting out the exact allegation.</p>
+          <h3>The Crown Prosecution Service</h3>
+          <p>The CPS is the independent body responsible for prosecuting criminal cases in England and Wales. They apply a two-stage test: whether there is sufficient evidence, and whether prosecution is in the public interest. Your defence solicitor can make representations to the CPS at any stage, including before a charging decision is made.</p>
+          <h3>Cautions and out of court disposals</h3>
+          <p>In less serious cases, the police or CPS may offer alternatives to prosecution, such as a simple caution, conditional caution, or a penalty notice. A caution is an admission of guilt and will appear on a criminal records check. Always take legal advice before accepting any caution.</p>
+        </div>
+      </div>
+
+      <div class="guide-section reveal" id="magistrates">
+        <div class="guide-section-header"><div class="guide-section-num">05</div><div class="guide-section-title">Magistrates Court</div></div>
+        <div class="guide-body">
+          <p>The Magistrates Court deals with the majority of criminal cases in England and Wales. Less serious offences (summary offences) are tried and sentenced here. More serious offences are sent up to the Crown Court.</p>
+          <h3>Types of offence</h3>
+          <p><strong>Summary offences</strong> can only be tried in the Magistrates Court (e.g. most motoring offences, minor assault, being drunk and disorderly).<br><br><strong>Either-way offences</strong> can be tried in either court. The magistrates decide whether to keep the case or send it to the Crown Court. You also have the right to elect Crown Court trial where you will be tried by a jury.<br><br><strong>Indictable-only offences</strong> (e.g. murder, rape, robbery) must go to the Crown Court. The Magistrates Court only deals with initial hearings and bail.</p>
+          <h3>First appearance</h3>
+          <p>Your first appearance at the Magistrates Court is often short. The charges are read out, you enter a plea if required, and the court deals with bail. Your solicitor will have prepared you for what to expect and will speak on your behalf.</p>
+          <div class="guide-tip"><div class="guide-tip-title">Entering your plea</div><p>Pleading guilty or not guilty is one of the most important decisions in your case. Take full legal advice before entering any plea. Pleading guilty at the earliest opportunity can reduce a sentence, but only makes sense if the evidence genuinely supports it and the charge is correct.</p></div>
+        </div>
+      </div>
+
+      <div class="guide-section reveal" id="crown-court">
+        <div class="guide-section-header"><div class="guide-section-num">06</div><div class="guide-section-title">Crown Court</div></div>
+        <div class="guide-body">
+          <p>The Crown Court deals with the most serious criminal offences and handles cases sent from the Magistrates Court. Cases are heard before a judge and, for not guilty pleas, a jury of 12 members of the public.</p>
+          <h3>Before trial</h3>
+          <p>There will usually be one or more preliminary hearings before the trial date. The prosecution must disclose all evidence to the defence, including material that might assist your case. Your solicitor and barrister will scrutinise all evidence and may challenge how it was obtained.</p>
+          <h3>The trial</h3>
+          <div class="guide-steps">
+            <div class="guide-step"><div class="guide-step-body"><strong>Prosecution opening:</strong> The prosecution barrister outlines the case to the jury and explains what they aim to prove.</div></div>
+            <div class="guide-step"><div class="guide-step-body"><strong>Prosecution evidence:</strong> Witnesses are called and can be cross-examined by your barrister.</div></div>
+            <div class="guide-step"><div class="guide-step-body"><strong>Defence evidence:</strong> You can give evidence yourself (though you are not obliged to) and call witnesses.</div></div>
+            <div class="guide-step"><div class="guide-step-body"><strong>Closing speeches:</strong> Both barristers summarise their cases for the jury.</div></div>
+            <div class="guide-step"><div class="guide-step-body"><strong>Summing up:</strong> The judge summarises the law and the evidence for the jury.</div></div>
+            <div class="guide-step"><div class="guide-step-body"><strong>Verdict:</strong> The jury deliberates and delivers a verdict. A unanimous or majority verdict (10 to 2) is accepted.</div></div>
+          </div>
+          <div class="guide-tip"><div class="guide-tip-title">The standard of proof</div><p>In a criminal trial the jury must be sure of guilt - "beyond reasonable doubt." The burden of proof lies entirely with the prosecution. You do not have to prove your innocence.</p></div>
+        </div>
+      </div>
+
+      <div class="guide-section reveal" id="sentencing">
+        <div class="guide-section-header"><div class="guide-section-num">07</div><div class="guide-section-title">Sentencing</div></div>
+        <div class="guide-body">
+          <p>If you plead or are found guilty, the court will pass sentence either immediately or after a short adjournment for reports. Sentencing is governed by guidelines produced by the Sentencing Council.</p>
+          <h3>Types of sentence</h3>
+          <p><strong>Custodial sentences</strong> (prison): Given where the offence is so serious no other sentence is justified. Can be immediate or suspended (where prison is only served if you reoffend or breach conditions).<br><br><strong>Community orders:</strong> Require you to complete unpaid work, attend rehabilitation programmes, or comply with other requirements in the community.<br><br><strong>Fines:</strong> Based on the seriousness of the offence and your financial means.<br><br><strong>Discharges:</strong> Conditional (where you are released but sentenced if you reoffend) or absolute (no further action).</p>
+          <h3>Mitigation</h3>
+          <p>Your barrister will address the court in mitigation before sentence is passed. This is your opportunity to place your personal circumstances, background, and any remorse before the court. Effective mitigation can significantly reduce a sentence.</p>
+        </div>
+      </div>
+
+      <div class="guide-section reveal" id="appeals">
+        <div class="guide-section-header"><div class="guide-section-num">08</div><div class="guide-section-title">Appeals</div></div>
+        <div class="guide-body">
+          <p>If you believe your conviction is wrong or your sentence is too harsh, you may have the right to appeal. Time limits apply and you should take legal advice immediately.</p>
+          <h3>Appeals against Magistrates Court decisions</h3>
+          <p>You can appeal to the Crown Court against conviction and/or sentence. The case is reheard in full. Appeals from the Crown Court go to the Court of Appeal (Criminal Division).</p>
+          <h3>Court of Appeal</h3>
+          <p>The Court of Appeal can quash a conviction, order a retrial, or reduce a sentence if it was manifestly excessive. You normally need permission to appeal. The Criminal Cases Review Commission (CCRC) can refer cases back to the Court of Appeal if new evidence or argument emerges after all appeal routes are exhausted.</p>
+          <div class="guide-tip"><div class="guide-tip-title">Time limits are strict</div><p>You have 21 days from conviction or sentence to appeal to the Crown Court, and 28 days from conviction to apply to the Court of Appeal. These limits can sometimes be extended but do not delay seeking advice.</p></div>
+        </div>
+      </div>
+
+      <div class="guide-section reveal" id="legal-aid">
+        <div class="guide-section-header"><div class="guide-section-num">09</div><div class="guide-section-title">Legal Aid Explained</div></div>
+        <div class="guide-body">
+          <p>Legal Aid means the government pays your legal costs. It is not charity - it is a right for those who qualify, and Tuckers is fully committed to providing Legal Aid funded representation.</p>
+          <h3>Police station</h3>
+          <p>Police station advice and representation is always free and automatic, regardless of your income. You do not need to apply or pass any test. Simply tell the police you want your solicitor and ask them to contact us.</p>
+          <h3>Magistrates Court</h3>
+          <p>Magistrates Court Legal Aid (called a Representation Order) is subject to an interests of justice test. Factors include the likelihood of a prison sentence, the complexity of the case, and your ability to represent yourself.</p>
+          <h3>Crown Court</h3>
+          <p>Crown Court Legal Aid is means-tested. Your income and savings are assessed. Those below the threshold receive free representation. Those above may pay a contribution during proceedings and may recover costs if acquitted.</p>
+          <div class="guide-tip"><div class="guide-tip-title">Do not let cost stop you getting advice</div><p>Always call us first. We will tell you whether you qualify for Legal Aid before you commit to any costs. Many people who think they will not qualify actually do. And for police station advice, there is never any cost to you.</p></div>
+        </div>
+      </div>
+
+      <div class="guide-section reveal" id="rights">
+        <div class="guide-section-header"><div class="guide-section-num">10</div><div class="guide-section-title">Your Rights</div></div>
+        <div class="guide-body">
+          <p>The Human Rights Act 1998 incorporates the European Convention on Human Rights into English law. Several rights are particularly important in criminal proceedings.</p>
+          <h3>Key rights</h3>
+          <div class="guide-steps">
+            <div class="guide-step"><div class="guide-step-body"><strong>Right to a fair trial (Article 6):</strong> You are presumed innocent until proven guilty. You have the right to legal representation and to know the case against you.</div></div>
+            <div class="guide-step"><div class="guide-step-body"><strong>Right to liberty (Article 5):</strong> You cannot be detained arbitrarily. Any detention must be lawful and reviewed promptly.</div></div>
+            <div class="guide-step"><div class="guide-step-body"><strong>Right to private life (Article 8):</strong> Relevant to surveillance, phone hacking, and the use of private information as evidence.</div></div>
+            <div class="guide-step"><div class="guide-step-body"><strong>Freedom from torture and inhuman treatment (Article 3):</strong> Covers treatment in custody and prison conditions.</div></div>
+          </div>
+          <div class="guide-tip"><div class="guide-tip-title">Know your rights - and call us if they are breached</div><p>If police have acted unlawfully or breached your rights, evidence obtained as a result may be inadmissible and you may have a civil claim against the police. Our Civil Liberties team handles exactly these cases.</p></div>
+        </div>
+        <div class="guide-cta-band">
+          <div><div class="guide-cta-text">Need legal advice right now?</div><div class="guide-cta-sub">Speak directly to a criminal defence lawyer - available 24/7</div></div>
+          <a href="tel:03309120010" class="btn-w" style="font-size:.72rem;padding:.75rem 1.5rem">Call 03309 120 010</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="f-emergency">
+    <div class="f-emergency-text"><strong>24-Hour Emergency Line</strong><span>Available every day including weekends and bank holidays</span></div>
+    <a href="tel:03309120010" class="f-emergency-num">03309 120 010</a>
+  </div>
+  <div class="f-top">
+    <div>
+      <div class="f-logo">Tuckers Solicitors</div>
+      <div class="f-tagbox">Standing Up For You</div>
+      <p class="f-desc">The UK's leading criminal defence law firm. Established 1980. Available 24/7 across 20+ offices.</p>
+      <p class="f-sra">Tuckers Solicitors LLP is authorised and regulated by the Solicitors Regulation Authority (No. 592449).</p>
+      <div class="f-social">
+        <a href="https://twitter.com/tuckerslaw" class="f-soc" target="_blank" rel="noopener">X</a>
+        <a href="https://www.facebook.com/criminalsolicitors" class="f-soc" target="_blank" rel="noopener">f</a>
+        <a href="https://www.linkedin.com/company/tuckers-solicitors" class="f-soc" target="_blank" rel="noopener">in</a>
+      </div>
+    </div>
+    <div class="f-col"><h4>Practice Areas</h4><ul class="f-links"><li><a href="practice-areas.html">Criminal Defence</a></li><li><a href="practice-areas.html#fraud">Fraud</a></li><li><a href="practice-areas.html#road-traffic">Road Traffic</a></li><li><a href="practice-areas.html">All Areas</a></li></ul></div>
+    <div class="f-col"><h4>Offices</h4><ul class="f-links"><li><a href="offices.html#london">London</a></li><li><a href="offices.html#manchester">Manchester</a></li><li><a href="offices.html#birmingham">Birmingham</a></li><li><a href="offices.html">All Offices</a></li></ul></div>
+    <div class="f-col"><h4>Legal Guide</h4><ul class="f-links"><li><a href="understand-the-law.html#arrested">If Arrested</a></li><li><a href="understand-the-law.html#magistrates">Magistrates Court</a></li><li><a href="understand-the-law.html#crown-court">Crown Court</a></li><li><a href="understand-the-law.html">Full Guide</a></li></ul></div>
+    <div class="f-col"><h4>Info</h4><ul class="f-links"><li><a href="our-team.html">Our Team</a></li><li><a href="news.html">News</a></li><li><a href="contact.html">Contact</a></li><li><a href="#">Careers</a></li></ul></div>
+  </div>
+  <div class="f-bottom">
+    <p class="f-copy">2026 Tuckers Solicitors LLP</p>
+    <div class="f-legal"><a href="#">Privacy Notice</a><a href="#">Terms of Use</a><a href="#">Complaints</a></div>
+  </div>
+</footer>
+<script src="../assets/shared.js"></script></body></html>
